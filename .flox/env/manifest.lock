@@ -1,0 +1,208 @@
+{
+  "lockfile-version": 1,
+  "manifest": {
+    "schema-version": "1.12.0",
+    "install": {
+      "flox-mcp-server": {
+        "pkg-path": "flox/flox-mcp-server",
+        "pkg-group": "flox-mcp-server",
+        "systems": [
+          "aarch64-darwin",
+          "x86_64-linux"
+        ]
+      },
+      "pi": {
+        "pkg-path": "flox/pi",
+        "pkg-group": "pi",
+        "version": "0.73.1"
+      }
+    },
+    "hook": {},
+    "profile": {},
+    "options": {}
+  },
+  "packages": [
+    {
+      "attr_path": "flox-mcp-server",
+      "broken": false,
+      "derivation": "/nix/store/xqxwlh8kh7jl51n2b04bqb5xgcwl2g42-flox-mcp-server-0.2.2.drv",
+      "description": "MCP server for Flox package manager",
+      "install_id": "flox-mcp-server",
+      "license": "MIT",
+      "locked_url": "ssh://git@github.com/flox/mcp-server.git?rev=e727f1b0f40c70b0335091e1a876e582abcccb5a",
+      "name": "flox-mcp-server-0.2.2",
+      "pname": "flox-mcp-server",
+      "rev": "e727f1b0f40c70b0335091e1a876e582abcccb5a",
+      "rev_count": 32,
+      "rev_date": "2026-04-20T17:03:53Z",
+      "scrape_date": "2026-05-30T23:53:55.971483Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.2.2",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "dist": "/nix/store/6y5c1wg3z3xaf7s8ffbjb0a0l8xqypm8-flox-mcp-server-0.2.2-dist",
+        "out": "/nix/store/pq350aj4njgjmgylg67ya4dsfg7q4a2j-flox-mcp-server-0.2.2"
+      },
+      "system": "aarch64-darwin",
+      "group": "flox-mcp-server",
+      "priority": 5
+    },
+    {
+      "attr_path": "flox-mcp-server",
+      "broken": false,
+      "derivation": "/nix/store/5nas66jwjhymiqmy0lda11knp5ijcl2y-flox-mcp-server-0.2.2.drv",
+      "description": "MCP server for Flox package manager",
+      "install_id": "flox-mcp-server",
+      "license": "MIT",
+      "locked_url": "ssh://git@github.com/flox/mcp-server.git?rev=03c79180a25caf8010acefd2502a4c77b37947a1",
+      "name": "flox-mcp-server-0.2.2",
+      "pname": "flox-mcp-server",
+      "rev": "03c79180a25caf8010acefd2502a4c77b37947a1",
+      "rev_count": 33,
+      "rev_date": "2026-04-20T17:02:10Z",
+      "scrape_date": "2026-05-30T23:53:55.971489Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.2.2",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "dist": "/nix/store/j5lb4fpxgbafxiscxqsfysqabfvwf2c3-flox-mcp-server-0.2.2-dist",
+        "out": "/nix/store/higvgc7w1pr7zxdn1jkhj1rwa7sfqf3s-flox-mcp-server-0.2.2"
+      },
+      "system": "x86_64-linux",
+      "group": "flox-mcp-server",
+      "priority": 5
+    },
+    {
+      "attr_path": "pi",
+      "broken": false,
+      "derivation": "/nix/store/2i7byarq9gm6lrb66ha34ldg9nh2mm98-pi-0.73.1.drv",
+      "description": "Terminal-based coding agent with multi-model support",
+      "install_id": "pi",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/floxenvs?rev=ec0dd4c37eabe9042c0d7dccbe550d407b51a28b",
+      "name": "pi-0.73.1",
+      "pname": "pi",
+      "rev": "ec0dd4c37eabe9042c0d7dccbe550d407b51a28b",
+      "rev_count": 3677,
+      "rev_date": "2026-05-20T12:30:23Z",
+      "scrape_date": "2026-05-30T23:49:24.569222Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.73.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/1jminqyr5lrm3414c7r2mh4zncl1r85z-pi-0.73.1"
+      },
+      "system": "aarch64-darwin",
+      "group": "pi",
+      "priority": 5
+    },
+    {
+      "attr_path": "pi",
+      "broken": false,
+      "derivation": "/nix/store/f8hnbg0dzimffw4rfadf2sjipm0bzm90-pi-0.73.1.drv",
+      "description": "Terminal-based coding agent with multi-model support",
+      "install_id": "pi",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/floxenvs?rev=ec0dd4c37eabe9042c0d7dccbe550d407b51a28b",
+      "name": "pi-0.73.1",
+      "pname": "pi",
+      "rev": "ec0dd4c37eabe9042c0d7dccbe550d407b51a28b",
+      "rev_count": 3677,
+      "rev_date": "2026-05-20T12:30:23Z",
+      "scrape_date": "2026-05-30T23:49:24.569229Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.73.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/n510ngrb9lm8jsk9cm0n8ybgnals9j91-pi-0.73.1"
+      },
+      "system": "aarch64-linux",
+      "group": "pi",
+      "priority": 5
+    },
+    {
+      "attr_path": "pi",
+      "broken": false,
+      "derivation": "/nix/store/hf8krxi2s11p9xggmcycmkmxdr1ca92z-pi-0.73.1.drv",
+      "description": "Terminal-based coding agent with multi-model support",
+      "install_id": "pi",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/floxenvs?rev=ec0dd4c37eabe9042c0d7dccbe550d407b51a28b",
+      "name": "pi-0.73.1",
+      "pname": "pi",
+      "rev": "ec0dd4c37eabe9042c0d7dccbe550d407b51a28b",
+      "rev_count": 3677,
+      "rev_date": "2026-05-20T12:30:23Z",
+      "scrape_date": "2026-05-30T23:49:24.569230Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.73.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/3smmwac87m55ijh9m808hf71vm88pqw1-pi-0.73.1"
+      },
+      "system": "x86_64-darwin",
+      "group": "pi",
+      "priority": 5
+    },
+    {
+      "attr_path": "pi",
+      "broken": false,
+      "derivation": "/nix/store/v0fh71n76bbyx4avqp7li4yppg1arkbn-pi-0.73.1.drv",
+      "description": "Terminal-based coding agent with multi-model support",
+      "install_id": "pi",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/floxenvs?rev=ec0dd4c37eabe9042c0d7dccbe550d407b51a28b",
+      "name": "pi-0.73.1",
+      "pname": "pi",
+      "rev": "ec0dd4c37eabe9042c0d7dccbe550d407b51a28b",
+      "rev_count": 3677,
+      "rev_date": "2026-05-20T12:30:23Z",
+      "scrape_date": "2026-05-30T23:49:24.569231Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.73.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/8aash68clxdkc6gn9gly9s6cfqi8kc1x-pi-0.73.1"
+      },
+      "system": "x86_64-linux",
+      "group": "pi",
+      "priority": 5
+    }
+  ]
+}
